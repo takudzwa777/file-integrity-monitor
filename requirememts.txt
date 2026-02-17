@@ -1,0 +1,7 @@
+# No external dependencies required!
+# Uses Python standard library only:
+# - hashlib (file hashing)
+# - os (file system operations)
+# - json (baseline storage)
+# - datetime (timestamps)
+# - time (real-time monitoring)

@@ -1,0 +1,50 @@
+{
+    "created": "2026-02-17T12:54:14.992149",
+    "files": {
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\baseline.json": {
+            "hash": "16e4b6e9539d91a5ca4a3f7ff967c5f261148f7ab45d1ba584f98e12ede8b174",
+            "size": 965,
+            "last_modified": "2026-02-17T12:50:16.387160"
+        },
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\file intergrity monitor.txt": {
+            "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size": 0,
+            "last_modified": "2026-02-17T12:35:31.065227"
+        },
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\file_monitor.py": {
+            "hash": "7a204ac7f2c4c7a6d3c33573d7f57100294a748757f2e61bcf95439ba34dd829",
+            "size": 12598,
+            "last_modified": "2026-02-17T12:49:46.582796"
+        },
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\main.py": {
+            "hash": "0fb91e96b9a544a96e022244cae4796e9c0938923abb7c4cb04c126a51e0fc9d",
+            "size": 6044,
+            "last_modified": "2026-02-17T12:51:49.439096"
+        },
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\test_file.txt": {
+            "hash": "db072e789849c66d6ff56e2ab095a73b85e0f97e58e08c88ad70b0e9d625a62f",
+            "size": 82,
+            "last_modified": "2026-02-17T12:40:47.452853"
+        },
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\test_files\\app.py": {
+            "hash": "58f2adabc7548a53c2e48dea2627190d847adf29d31d59d348b87f4ee0962fb3",
+            "size": 20,
+            "last_modified": "2026-02-17T12:50:16.379811"
+        },
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\test_files\\config.txt": {
+            "hash": "1bbd3c2d0a4d7e68b1c9343dcd27769d6c4d7725b2f7e87da62d31964f2ecaf5",
+            "size": 36,
+            "last_modified": "2026-02-17T12:50:16.387160"
+        },
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\test_files\\suspicious_file.txt": {
+            "hash": "f1ebddc916126f5401043877d33a08202d0b72763e9cc74d5b9c89c8ee3f4193",
+            "size": 79,
+            "last_modified": "2026-02-17T12:50:16.389686"
+        },
+        "C:\\Users\\takud\\OneDrive\\Documents\\Cyber Security Projects\\file-integrity-monitor\\__pycache__\\file_monitor.cpython-311.pyc": {
+            "hash": "3c929bcd9f4c714dddc14656714cb659c3cb45113d2df21c166d5b6095bca71f",
+            "size": 17347,
+            "last_modified": "2026-02-17T12:52:06.721693"
+        }
+    }
+}
